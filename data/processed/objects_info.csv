@@ -1,0 +1,1075 @@
+market,commodity,category,unit,period_label,admin1,admin2,latitude,longitude,price_cv,price_pct_change,avg_price
+Gaza,Bread,cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.1415078449391851,50.0,2.667777777777778
+Gaza,Bread,cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0375047431064615,0.0,2.926944444444445
+Gaza,Bread,cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0499410022937468,-16.666666666666664,2.6877777777777774
+Gaza,Bread,cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0817491054428407,-6.799999999999998,2.2444444444444445
+Gaza,Bread,cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0219485009840356,5.485232067510544,2.401388888888889
+Gaza North,Bread,cereals and tubers,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0422764624608114,-10.714285714285708,2.728
+Gaza North,Bread,cereals and tubers,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.086041561818507,-6.799999999999998,2.3169444444444443
+Gaza North,Bread,cereals and tubers,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.027402033240939,4.6025104602510405,2.3666666666666667
+Gaza Strip,Bread,cereals and tubers,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.941859656173879,765.1999999999999,3.353333333333333
+Gaza Strip,Bread,cereals and tubers,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.4658705631970348,-67.53846153846155,12.086363636363636
+Rafah,Bread,cereals and tubers,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0561195640267034,10.377358490566026,2.27
+Rafah,Bread,cereals and tubers,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0268843532172109,6.837606837606844,2.3916666666666666
+Bethlehem,Bread,cereals and tubers,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0247783425998776,0.0,3.9635
+Bethlehem,Bread,cereals and tubers,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.029105825165712,-5.500000000000005,3.874444444444445
+Bethlehem,Bread,cereals and tubers,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0085597996220637,4.438642297650128,3.9869444444444446
+Hebron,Bread,cereals and tubers,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0044766125675671,0.0,3.996
+Hebron,Bread,cereals and tubers,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0669130690565021,-12.5,3.6944444444444446
+Hebron,Bread,cereals and tubers,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0044796019582632,2.040816326530614,3.993333333333333
+Jenin,Bread,cereals and tubers,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0152509201830333,0.0,3.9815
+Jenin,Bread,cereals and tubers,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0669130690565021,-12.5,3.6944444444444446
+Jenin,Bread,cereals and tubers,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.020720641747095,4.857142857142855,3.548611111111111
+Jericho,Bread,cereals and tubers,KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,4.0
+Jericho,Bread,cereals and tubers,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0,0.0,4.0
+Jericho,Bread,cereals and tubers,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0,0.0,4.0
+Nablus,Bread,cereals and tubers,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0,0.0,4.0
+Nablus,Bread,cereals and tubers,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0071891432143667,-1.0000000000000009,3.9777777777777774
+Nablus,Bread,cereals and tubers,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0056026341062549,1.010101010101011,3.982222222222223
+Qalqiliya,Bread,cereals and tubers,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0061576537119783,0.0,3.9945
+Qalqiliya,Bread,cereals and tubers,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0,0.0,4.0
+Qalqiliya,Bread,cereals and tubers,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0,0.0,4.0
+Ramallah,Bread,cereals and tubers,KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0,0.0,4.0
+Ramallah,Bread,cereals and tubers,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,4.0
+Ramallah,Bread,cereals and tubers,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0016662038322688,0.0,4.001111111111111
+Tulkarem,Bread,cereals and tubers,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0,0.0,4.0
+Tulkarem,Bread,cereals and tubers,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0529060355583227,-10.750000000000004,3.7569444444444446
+Tulkarem,Bread,cereals and tubers,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0476962467645861,10.084033613445389,3.793888888888889
+West Bank,Bread,cereals and tubers,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0449916973004409,16.87657430730477,4.546666666666667
+West Bank,Bread,cereals and tubers,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0036669713970346,0.6465517241379364,4.658181818181818
+Gaza,Potatoes (medium size),cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0,0.0,2.28
+Gaza,Potatoes (medium size),cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.1366764736114907,13.99999999999999,1.9296
+Gaza,Potatoes (medium size),cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1737202105303373,43.74999999999999,1.783611111111111
+Gaza North,Potatoes (medium size),cereals and tubers,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0183664099009493,2.6315789473684235,1.54
+Gaza North,Potatoes (medium size),cereals and tubers,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1195681182468036,9.909909909909898,2.021666666666667
+Gaza North,Potatoes (medium size),cereals and tubers,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.137963915743671,23.353293413173663,1.8808333333333327
+Gaza Strip,Potatoes (medium size),cereals and tubers,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.568467667625144,1704.1237113402065,9.3025
+Gaza Strip,Potatoes (medium size),cereals and tubers,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.043483708605204,-45.89041095890411,19.305909090909093
+Rafah,Potatoes (medium size),cereals and tubers,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.1533393539748679,8.121827411167509,1.8886363636363637
+Rafah,Potatoes (medium size),cereals and tubers,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1726663012981242,4.3209876543209775,1.7602777777777776
+Bethlehem,Potatoes (medium size),cereals and tubers,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.1952062210842677,10.545454545454549,3.2
+Bethlehem,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.1218839778356965,11.988304093567256,3.671481481481481
+Bethlehem,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.1063970915164199,-16.990291262135926,3.6441666666666666
+Hebron,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.1177589597030352,23.99999999999999,4.0019230769230765
+Hebron,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.1013256488890569,-5.399999999999992,3.935555555555556
+Jenin,Potatoes (medium size),cereals and tubers,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0,0.0,3.08
+Jenin,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.1772831812755573,57.728706624605685,3.5403703703703706
+Jenin,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.1614331095142383,-30.8,3.552222222222222
+Jericho,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0976406138283329,28.901734104046245,3.418846153846154
+Jericho,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.1189330578161124,7.651715039577837,3.3941666666666666
+Nablus,Potatoes (medium size),cereals and tubers,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.1304316985408239,12.977099236641216,2.8325
+Nablus,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1891648175373349,87.26591760299625,3.616
+Nablus,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1522898070672248,23.52941176470588,3.6380555555555554
+Qalqiliya,Potatoes (medium size),cereals and tubers,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.1592146588299111,34.91620111731844,3.818
+Qalqiliya,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1333884111720785,55.84795321637428,4.055000000000001
+Qalqiliya,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.1386046194240231,17.473684210526315,4.025277777777777
+Ramallah,Potatoes (medium size),cereals and tubers,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.1417290761515588,19.863013698630137,3.24
+Ramallah,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0921667927594011,12.82660332541568,3.987857142857143
+Ramallah,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2259479673611972,-16.81614349775785,3.365277777777778
+Tulkarem,Potatoes (medium size),cereals and tubers,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.1281624936373934,31.920903954802256,3.6776
+Tulkarem,Potatoes (medium size),cereals and tubers,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.1477171057539045,-5.827505827505827,3.654722222222222
+West Bank,Potatoes (medium size),cereals and tubers,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.207682204833714,28.15315315315315,4.578888888888889
+West Bank,Potatoes (medium size),cereals and tubers,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.1504849579979063,7.4309978768577425,3.7627272727272727
+Gaza,Rice (long grain),cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.0527442633370244,-13.615384615384611,13.139166666666666
+Gaza,Rice (long grain),cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0891931399427778,-18.53360488798371,7.98861111111111
+Gaza,Rice (long grain),cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.1633655769119626,37.5,9.143055555555556
+Gaza,Rice (long grain),cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0248008146122801,-9.090909090909092,10.807777777777778
+Gaza,Rice (long grain),cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.0245747035872538,-8.538011695906437,7.9592307692307696
+Gaza,"Rice (short grain, low quality, local)",cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.1819530350866919,75.0,5.739166666666667
+Gaza,"Rice (short grain, low quality, local)",cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0842029883311436,0.0,7.242500000000001
+Gaza,"Rice (short grain, low quality, local)",cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0440406771209964,9.14051841746248,7.642777777777777
+Gaza,"Rice (short grain, low quality, local)",cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0196835244979589,-4.214559386973181,7.818333333333332
+Gaza,"Rice (short grain, low quality, local)",cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.0201300923894457,7.133243606998657,7.803076923076923
+Gaza,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0925334830665262,20.8,136.7875
+Gaza,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0487487782739063,-13.333333333333334,146.67583333333334
+Gaza,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0684241581477825,8.976923076923066,143.83166666666665
+Gaza North,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0860476724516972,15.384615384615383,140.27941176470588
+Gaza North,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0413656944378848,-16.666666666666664,143.13194444444446
+Gaza North,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0670739584754013,13.80617217108825,143.41277777777776
+Gaza Strip,"Rice (small grain, imported)",cereals and tubers,25 KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.0792532138776452,18.180027575339768,163.37305555555557
+Gaza Strip,"Rice (small grain, imported)",cereals and tubers,25 KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.0295745309335915,-24.55555555555555,209.05454545454543
+Rafah,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0576744864971341,-7.894736842105263,146.72727272727272
+Rafah,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0590604425715979,3.571428571428571,142.42388888888888
+Bethlehem,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0366869678205237,4.530970700240937,131.192
+Bethlehem,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0810119081756212,5.709981167608295,123.19888888888887
+Bethlehem,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0468737557796832,-6.847410497045529,137.44916666666666
+Hebron,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Hebron,31.52,35.09,0.041612861683359,7.077140835102608,133.0845
+Hebron,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Hebron,31.52,35.09,0.074860227806159,3.132601164590551,123.32583333333332
+Hebron,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0489712811116841,-7.972076788830707,136.82416666666666
+Jenin,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Jenin,32.46,35.29,0.037372182860272,2.923976608187134,133.7625
+Jenin,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0755731772453722,8.145593869731798,122.4625
+Jenin,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0411462675203922,-5.190140845070426,138.49694444444447
+Jericho,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0394771753748047,1.2607275765170691,134.65
+Jericho,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0642051000328626,11.538461538461538,125.19444444444444
+Jericho,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0382296912350534,-6.896551724137931,139.1925
+Nablus,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Nablus,32.22,35.25,0.033577810430436,2.581395348837219,133.1275
+Nablus,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0605939082125132,3.436243647121293,123.85472222222224
+Nablus,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0341545305126836,-5.236997550785176,136.82833333333332
+Qalqiliya,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0565257873069318,10.865652102765509,131.9375
+Qalqiliya,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0636554676138025,-0.1189060642092721,125.4725
+Qalqiliya,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0325559476023682,-3.1974248927038618,139.68277777777777
+Ramallah,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0291117890474414,1.4333829403932,130.4175
+Ramallah,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.075406312876313,6.666666666666667,122.02777777777776
+Ramallah,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0530534287300117,-6.639653088789348,134.5736111111111
+Tulkarem,"Rice (small grain, imported)",cereals and tubers,25 KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0345039553924445,0.1908396946564885,133.3415
+Tulkarem,"Rice (small grain, imported)",cereals and tubers,25 KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0687405476467868,1.2785178380033588,123.86305555555556
+Tulkarem,"Rice (small grain, imported)",cereals and tubers,25 KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0567117603001284,-3.850080210004356,138.98361111111112
+West Bank,"Rice (small grain, imported)",cereals and tubers,25 KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.073879259338246,20.25974025974027,152.14444444444445
+West Bank,"Rice (small grain, imported)",cereals and tubers,25 KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0172288743311736,-4.0938561284347,159.13863636363638
+Gaza,Semolina,cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.1887371680362023,63.63636363636363,4.2619444444444445
+Gaza,Semolina,cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0463319992507245,7.333333333333335,4.712777777777777
+Gaza,Semolina,cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0354187543523036,3.711790393013098,4.730833333333333
+Gaza,Semolina,cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0261255438822129,-4.674796747967471,4.603055555555556
+Gaza,Semolina,cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.0294955841937977,5.470459518599562,4.700769230769231
+Gaza,Wheat,cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.2594791894313564,13.207547169811324,2.741388888888889
+Gaza,Wheat,cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.1135717785522375,33.33333333333333,3.635
+Gaza,Wheat,cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.2515169318495537,-39.5,2.811666666666667
+Gaza,Wheat flour,cereals and tubers,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.1700800996884805,38.768115942029,4.255833333333333
+Gaza,Wheat flour,cereals and tubers,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.1405164718607897,-15.143603133159267,4.314444444444444
+Gaza,Wheat flour,cereals and tubers,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0872402517599243,-7.142857142857142,3.453611111111111
+Gaza,Wheat flour,cereals and tubers,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0641328163195901,-9.999999999999998,3.4519444444444445
+Gaza,Wheat flour,cereals and tubers,KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.0195472750139557,-3.200000000000003,3.6584615384615375
+Bethlehem,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0532991637322678,0.0,130.10416666666666
+Bethlehem,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0258516478488802,1.7857142857142856,136.93055555555554
+Hebron,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0263282781791208,-5.6000000000000005,117.45833333333331
+Hebron,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0543259448043216,12.5,123.16666666666669
+Jenin,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0293504797126735,0.0,117.625
+Jenin,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0367049628015049,15.275000000000013,127.75
+Jericho,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Jericho,31.86,35.47,0.042120961940947,-6.94972067039106,122.63458333333334
+Jericho,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0250178101268652,9.107526027179524,129.54777777777778
+Nablus,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Nablus,32.22,35.25,0.042120961940947,-6.94972067039106,122.63458333333334
+Nablus,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0250178101268652,9.107526027179524,129.54777777777778
+Qalqiliya,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0541445147359983,-10.70091743119266,118.00291666666668
+Qalqiliya,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0335674683768462,8.108327252087905,130.3425
+Ramallah,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.112823240659079,-16.72,129.98125000000002
+Ramallah,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0250178101268652,9.107526027179524,129.54777777777778
+Tulkarem,Wheat flour,cereals and tubers,60 KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.042120961940947,-6.94972067039106,122.63458333333334
+Tulkarem,Wheat flour,cereals and tubers,60 KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0250178101268652,9.107526027179524,129.54777777777778
+West Bank,Wheat flour,cereals and tubers,60 KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0708742033345211,26.278147571165565,181.81166666666667
+West Bank,Wheat flour,cereals and tubers,60 KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.012231794406238,2.7950136955671083,178.73227272727274
+Gaza,Wheat flour (locally processed),cereals and tubers,50 KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0654214967158982,22.22222222222222,76.08333333333333
+Gaza,Wheat flour (locally processed),cereals and tubers,50 KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1344320035365326,64.77272727272727,83.86111111111111
+Gaza North,Wheat flour (locally processed),cereals and tubers,50 KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0612865314764768,22.22222222222222,76.125
+Gaza North,Wheat flour (locally processed),cereals and tubers,50 KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1455194862813576,70.45454545454545,83.52777777777777
+Gaza Strip,Wheat flour (locally processed),cereals and tubers,50 KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.106149445153415,1038.888888888889,381.8438888888889
+Gaza Strip,Wheat flour (locally processed),cereals and tubers,50 KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.5679255660543447,-58.04432537749634,416.7522727272727
+Rafah,Wheat flour (locally processed),cereals and tubers,50 KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0629436633975554,22.22222222222222,75.0
+Rafah,Wheat flour (locally processed),cereals and tubers,50 KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1427753725891722,69.54022988505747,83.19444444444444
+Gaza,Eggs,"meat, fish and eggs",2 KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.19034135988779,-3.8461538461538463,14.3375
+Gaza,Eggs,"meat, fish and eggs",2 KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0890519674052485,15.53398058252427,11.915277777777778
+Gaza,Eggs,"meat, fish and eggs",2 KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1089415126414722,-9.504792332268366,10.969166666666666
+Gaza North,Eggs,"meat, fish and eggs",2 KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.197377352766118,0.0,14.075
+Gaza North,Eggs,"meat, fish and eggs",2 KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1066464038498049,12.999999999999998,11.72111111111111
+Gaza North,Eggs,"meat, fish and eggs",2 KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0919518152122633,-9.760000000000003,11.107777777777777
+Gaza Strip,Eggs,"meat, fish and eggs",2 KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.261332204421063,909.641638225256,45.380833333333335
+Gaza Strip,Eggs,"meat, fish and eggs",2 KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.1894567158760587,-41.82539682539683,150.82500000000002
+Rafah,Eggs,"meat, fish and eggs",2 KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.067367733192556,-3.61538461538462,11.819545454545452
+Rafah,Eggs,"meat, fish and eggs",2 KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1222033528821953,-9.22213311948677,10.695
+Bethlehem,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0903750784053763,-10.000000000000009,18.128
+Bethlehem,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0911820420282673,14.88693467336683,17.679722222222225
+Bethlehem,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0781602091224306,-14.609850581073603,16.741944444444446
+Hebron,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Hebron,31.52,35.09,0.1248686760219267,-0.2587322121604199,16.9755
+Hebron,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Hebron,31.52,35.09,0.1385242995254033,22.181818181818187,15.297222222222224
+Hebron,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Hebron,31.52,35.09,0.1168703755138459,-23.416149068322987,14.894166666666669
+Jenin,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0885671737032428,5.533333333333334,16.7755
+Jenin,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Jenin,32.46,35.29,0.1699449432555628,14.632501685772084,15.466944444444444
+Jenin,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Jenin,32.46,35.29,0.1137654434323142,-25.260576333537703,15.06
+Jericho,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.1255688665970209,-1.084875558391831,17.438499999999998
+Jericho,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Jericho,31.86,35.47,0.093113427236888,9.575185434929196,15.698888888888888
+Jericho,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0919930276003967,-9.253731343283588,15.558333333333334
+Nablus,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Nablus,32.22,35.25,0.1269445884890798,5.225806451612895,17.02
+Nablus,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1450558572427343,12.768817204301078,15.186666666666667
+Nablus,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0852226621649204,-15.096618357487912,15.388055555555557
+Qalqiliya,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.1189488848428949,-2.084649399873658,16.825499999999998
+Qalqiliya,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1468332128175697,15.24347212420606,14.68638888888889
+Qalqiliya,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.1205267851644214,-20.924574209245748,14.676111111111112
+Ramallah,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.113936793463611,0.0,16.7225
+Ramallah,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1662681610316324,18.35853131749461,15.127777777777778
+Ramallah,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0897222953713772,-11.994949494949497,15.007222222222222
+Tulkarem,Eggs,"meat, fish and eggs",2 KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.1119671601525985,-2.084649399873658,16.1325
+Tulkarem,Eggs,"meat, fish and eggs",2 KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.1462530259229847,41.14285714285715,14.449444444444444
+Tulkarem,Eggs,"meat, fish and eggs",2 KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.135640745367192,-21.941412981045374,14.493611111111113
+West Bank,Eggs,"meat, fish and eggs",2 KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.1466796465939234,0.1994680851063905,18.64638888888889
+West Bank,Eggs,"meat, fish and eggs",2 KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.1577593531331731,-13.718411552346575,17.206818181818182
+Gaza,Fish (frozen),"meat, fish and eggs",KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0316531757334251,-7.6923076923076925,12.58375
+Gaza,Fish (frozen),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0465528207798409,-5.825242718446603,11.03
+Gaza,Fish (frozen),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0354003014119213,6.18556701030928,10.493611111111113
+Gaza North,Fish (frozen),"meat, fish and eggs",KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0877707451472511,-19.230769230769237,11.25
+Gaza North,Fish (frozen),"meat, fish and eggs",KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0584519051557216,0.0,10.071428571428571
+Gaza North,Fish (frozen),"meat, fish and eggs",KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0634034827383218,9.090909090909092,10.041666666666666
+Gaza Strip,Fish (frozen),"meat, fish and eggs",KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.7927619167335721,505.1191526919682,20.07416666666667
+Gaza Strip,Fish (frozen),"meat, fish and eggs",KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.3829021735710124,-29.17358114835712,31.975
+Rafah,Fish (frozen),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0517417257338065,0.0,11.409090909090908
+Rafah,Fish (frozen),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0853029705583522,-8.333333333333332,11.02777777777778
+Bethlehem,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0572821961869479,8.0,13.333333333333334
+Bethlehem,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0330869489407202,-10.714285714285714,12.785384615384617
+Bethlehem,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0291290533519238,7.200000000000002,13.052777777777775
+Hebron,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0206777962014207,0.0,15.766
+Hebron,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0369400172858734,-9.67741935483871,15.805666666666667
+Hebron,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0401078706301906,-6.81663258350375,13.296944444444444
+Jenin,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0,0.0,16.0
+Jenin,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0,0.0,16.0
+Jenin,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0108504790210618,6.25,16.036944444444444
+Jericho,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Jericho,31.86,35.47,0.033660241152528,7.166778298727397,15.2325
+Jericho,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0430535948615213,0.0,14.607142857142858
+Jericho,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0301492311573005,0.0,14.833333333333334
+Nablus,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0,0.0,16.0
+Nablus,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0433973237661228,0.0,14.73923076923077
+Nablus,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0090987097197141,6.451612903225806,16.01388888888889
+Qalqiliya,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0380662263679722,-6.666666666666667,14.59142857142857
+Qalqiliya,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0225350912443847,6.66666666666667,13.953571428571427
+Qalqiliya,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0164957940178637,2.77777777777778,14.438888888888888
+Ramallah,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.0327325506925243,-3.333333333333333,14.625
+Ramallah,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0375892008463397,0.0,14.038461538461538
+Ramallah,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0261790508517714,7.315288953913679,14.054444444444444
+Tulkarem,Fish (frozen),"meat, fish and eggs",KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.04972215786891,-8.144519289650939,15.443333333333332
+Tulkarem,Fish (frozen),"meat, fish and eggs",KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0250291445452464,2.3571428571428577,13.853076923076925
+Tulkarem,Fish (frozen),"meat, fish and eggs",KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0087597671842376,0.0,14.981111111111112
+West Bank,Fish (frozen),"meat, fish and eggs",KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0294557008661737,5.944517833553491,15.210833333333332
+West Bank,Fish (frozen),"meat, fish and eggs",KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0521859591504741,9.435133457479823,16.604545454545455
+Gaza,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.1101281199635217,16.88970927549606,23.5
+Gaza,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0961078931888861,3.7735849056603774,24.765555555555554
+Gaza North,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0,0.0,30.0
+Gaza North,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.1653167107909818,-25.666666666666664,25.492
+Rafah,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.1102673911871117,20.0,24.818181818181817
+Bethlehem,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0539136460353125,-11.11111111111111,30.784
+Bethlehem,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.097786126060021,20.0,28.53703703703704
+Hebron,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0321412173266612,-4.444444444444445,44.0
+Hebron,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Hebron,31.52,35.09,0.1121801484182024,-5.555555555555555,41.44
+Jenin,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0415945165403851,0.0,25.5
+Jenin,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0626188290891477,0.0,27.21153846153846
+Jericho,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0460443454736346,1.7971367651538332,31.9375
+Jericho,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0393945075211894,-6.278280542986423,33.42888888888889
+Nablus,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0844902832960428,15.384615384615383,34.166666666666664
+Nablus,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0716725725095335,0.0,37.75615384615384
+Qalqiliya,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0,0.0,27.0
+Qalqiliya,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0844277362275464,-18.75,31.96296296296296
+Ramallah,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.1087856586440842,-14.285714285714285,32.5
+Ramallah,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0747224172124438,0.0,33.38740740740741
+Tulkarem,Fish (red snapper),"meat, fish and eggs",KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0793861925489243,12.06896551724138,32.5625
+Tulkarem,Fish (red snapper),"meat, fish and eggs",KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0353211231603856,-7.246376811594203,33.14458333333334
+Gaza,Meat (beef),"meat, fish and eggs",KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.1427671888200373,33.33333333333333,50.734
+Gaza,Meat (beef),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0852779060998905,3.013134174607267,40.6532
+Gaza,Meat (beef),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0426200503458718,-2.564102564102564,38.56944444444444
+Gaza North,Meat (beef),"meat, fish and eggs",KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0994758909752395,18.27956989247312,49.333333333333336
+Gaza North,Meat (beef),"meat, fish and eggs",KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0715224657579093,-20.77551020408163,43.906000000000006
+Gaza North,Meat (beef),"meat, fish and eggs",KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.058603186325064,-0.2226620484908545,38.82055555555556
+Gaza Strip,Meat (beef),"meat, fish and eggs",KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.8124884487705375,549.3506493506493,93.72
+Gaza Strip,Meat (beef),"meat, fish and eggs",KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.5380558418660284,-49.264,214.78272727272727
+Rafah,Meat (beef),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0993731264508215,4.282051282051286,40.644090909090906
+Rafah,Meat (beef),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0568699558495927,-8.974358974358974,37.63861111111111
+Bethlehem,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0179798517888514,1.8867924528301887,53.25
+Bethlehem,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0455781525023925,-13.79310344827586,50.8032
+Bethlehem,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0091617392523564,0.0,49.81027777777778
+Hebron,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0904106935473564,19.51219512195122,56.5
+Hebron,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0760175220291612,-16.591928251121075,48.5344
+Hebron,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0226242128141436,3.9002557544757,49.815
+Jenin,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Jenin,32.46,35.29,0.1109678314248392,25.34,54.7925
+Jenin,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0933745728716823,-21.09375,49.85384615384616
+Jenin,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0333215793500712,-2.941176470588235,51.61111111111112
+Jericho,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0614875461901345,9.090909090909092,57.5
+Jericho,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0765115732527354,-18.0327868852459,51.75259259259259
+Jericho,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0333848972937668,0.0,51.01888888888889
+Nablus,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Nablus,32.22,35.25,0.1192683648398808,18.66,52.27666666666666
+Nablus,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0438976882594188,-12.036363636363632,49.59931034482759
+Nablus,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0244449748908607,1.0416666666666663,50.06444444444444
+Qalqiliya,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.1428086877874517,31.37727173199036,54.334
+Qalqiliya,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0430121147987071,-1.7777777777777717,45.959583333333335
+Qalqiliya,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0278366405216529,10.859728506787324,48.650000000000006
+Ramallah,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.1035644522445949,24.23414634146342,57.55
+Ramallah,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0721764244536257,-9.676795045480937,46.8508
+Ramallah,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.029487985892799,6.276058810621022,49.293055555555554
+Tulkarem,Meat (beef),"meat, fish and eggs",KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0912328038298134,25.0,51.785714285714285
+Tulkarem,Meat (beef),"meat, fish and eggs",KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0685569111496366,-11.50442477876106,47.18518518518518
+Tulkarem,Meat (beef),"meat, fish and eggs",KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0048352005545604,0.0,50.02305555555555
+West Bank,Meat (beef),"meat, fish and eggs",KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0798640858483325,24.816775244299684,54.168055555555554
+West Bank,Meat (beef),"meat, fish and eggs",KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0544618139736749,12.69944643438619,66.695
+Gaza,Meat (chicken),"meat, fish and eggs",KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.1803550868266546,66.66666666666666,13.559444444444445
+Gaza,Meat (chicken),"meat, fish and eggs",KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0925293415863967,4.918032786885246,14.051944444444445
+Gaza,Meat (chicken),"meat, fish and eggs",KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0841854034357912,-3.125,16.35666666666667
+Gaza,Meat (chicken),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.097057788491942,-3.7037037037037033,14.612777777777776
+Gaza,Meat (chicken),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.099868515253203,7.729138166894671,14.792777777777776
+Gaza North,Meat (chicken),"meat, fish and eggs",KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.025839189713389,-3.588644884842002,18.335
+Gaza North,Meat (chicken),"meat, fish and eggs",KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0832470811678227,-13.599999999999996,13.905925925925926
+Gaza North,Meat (chicken),"meat, fish and eggs",KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1147783039868464,8.002832861189809,14.745833333333334
+Gaza Strip,Meat (chicken),"meat, fish and eggs",KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.8232080607306272,506.0606060606061,26.87333333333333
+Gaza Strip,Meat (chicken),"meat, fish and eggs",KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.2820348759776734,-29.70992366412214,64.45636363636363
+Rafah,Meat (chicken),"meat, fish and eggs",KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0792662683564034,-21.428571428571427,13.727272727272728
+Rafah,Meat (chicken),"meat, fish and eggs",KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1566229323934692,16.666666666666664,13.805555555555555
+Bethlehem,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.1356494836147235,-16.496250852079072,14.153333333333334
+Bethlehem,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.1123276119505841,-18.04635761589404,11.803703703703704
+Bethlehem,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.1109786523998057,25.49019607843139,12.2125
+Hebron,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0243829924547085,-3.389830508474576,14.5
+Hebron,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0875568433812831,-13.15384615384616,13.65576923076923
+Hebron,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Hebron,31.52,35.09,0.1116345449224143,9.4090202177294,13.984722222222222
+Jenin,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0425043142961687,-7.017543859649122,13.583333333333334
+Jenin,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Jenin,32.46,35.29,0.1076216636876317,-30.75,13.0725
+Jenin,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Jenin,32.46,35.29,0.1067589644776358,29.04062229904926,13.795
+Jericho,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0895539926387984,10.344827586206897,15.375
+Jericho,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Jericho,31.86,35.47,0.129180776341424,-37.5,12.02
+Jericho,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Jericho,31.86,35.47,0.1329688518808123,58.82352941176471,12.290277777777778
+Nablus,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0812663530729269,-14.03719256148771,15.875
+Nablus,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1049725801799554,-18.15384615384615,12.86576923076923
+Nablus,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1124407960749726,27.06209453197407,13.155277777777776
+Qalqiliya,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0211076651100461,-2.941176470588235,16.75
+Qalqiliya,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.074185635164417,-11.937377690802348,15.167037037037035
+Qalqiliya,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0777648710700086,23.22628827483196,15.868611111111113
+Ramallah,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.1197471921860292,0.0,13.73
+Ramallah,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0977070979277802,-26.09046849757674,12.11923076923077
+Ramallah,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.1132124510019865,29.79797979797979,12.530555555555557
+Tulkarem,Meat (chicken),"meat, fish and eggs",KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0621392835661532,6.451612903225806,16.75
+Tulkarem,Meat (chicken),"meat, fish and eggs",KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0944769353884271,-27.3125,14.624137931034484
+Tulkarem,Meat (chicken),"meat, fish and eggs",KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.1093440150899168,35.55555555555556,14.726388888888888
+West Bank,Meat (chicken),"meat, fish and eggs",KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.1205812247932927,-10.803127221037666,15.698888888888888
+West Bank,Meat (chicken),"meat, fish and eggs",KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.1274458679359713,-4.261363636363634,15.059545454545455
+Gaza,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0260271930648758,3.749812509374531,67.92
+Gaza,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0792794937254508,-12.190838577491585,57.339615384615385
+Gaza,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0959031793139089,5.454545454545454,54.11111111111112
+Gaza North,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0545050572657425,3.8461538461538463,67.14285714285714
+Gaza North,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0734543730471354,-25.18248175182482,56.51851851851852
+Gaza North,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0677267256112468,-5.555555555555555,52.766666666666666
+Gaza Strip,"Meat (goat, with bones)","meat, fish and eggs",KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.7460195925507119,407.09310850439886,108.55277777777778
+Gaza Strip,"Meat (goat, with bones)","meat, fish and eggs",KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.5378244812944779,-49.192178407489074,237.7040909090909
+Rafah,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0622878733655698,-4.166666666666666,57.15909090909091
+Rafah,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0764646380746918,-13.636363636363637,51.73611111111112
+Bethlehem,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0097531969818834,-1.36986301369863,72.5
+Bethlehem,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.0579002981600049,-7.4074074074074066,76.31148148148148
+Bethlehem,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0392532618465105,3.333333333333333,76.33055555555556
+Hebron,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0657231802295965,19.51219512195122,77.125
+Hebron,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0876120571935143,-25.875000000000004,65.41576923076923
+Hebron,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Hebron,31.52,35.09,0.1436217102971425,36.47260273972604,73.18055555555556
+Jenin,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0044988332664126,0.78125,64.16666666666667
+Jenin,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0276518097272895,-3.948387096774197,76.41777777777779
+Jenin,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0438445758956954,-1.0343901128425526,75.56527777777778
+Jericho,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0712171868770981,4.439999999999998,77.27666666666666
+Jericho,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0299879942333119,-3.2962962962962985,77.1464
+Jericho,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0616050679583823,14.898506319417852,82.75472222222223
+Nablus,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0262461746746586,4.849279161205764,68.95285714285714
+Nablus,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0412065793621177,-10.47076959563619,76.1196
+Nablus,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0409178704509182,0.1550788317394734,78.81416666666667
+Qalqiliya,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.1062280397749775,23.6854571293226,66.798
+Qalqiliya,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0318385971317781,-9.333333333333334,71.12192307692308
+Qalqiliya,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0635454434544378,12.949640287769784,73.43333333333334
+Ramallah,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.1159452836212859,26.11406844106464,75.22333333333334
+Ramallah,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0632545951714374,-9.665885834052526,76.3025
+Ramallah,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0360630171334855,2.542256424350706,74.53055555555555
+Tulkarem,"Meat (goat, with bones)","meat, fish and eggs",KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0695514866740866,10.344827586206897,76.25
+Tulkarem,"Meat (goat, with bones)","meat, fish and eggs",KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0453276815689836,2.303448275862072,71.75384615384615
+Tulkarem,"Meat (goat, with bones)","meat, fish and eggs",KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0556826639404092,6.666666666666667,73.7038888888889
+West Bank,"Meat (goat, with bones)","meat, fish and eggs",KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0361528133249492,13.048454788248767,84.20361111111112
+West Bank,"Meat (goat, with bones)","meat, fish and eggs",KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0618222903953442,17.132320071524358,100.79818181818182
+Gaza,Cheese (goat),milk and dairy,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.07547592055307,12.5,18.285714285714285
+Gaza,Cheese (goat),milk and dairy,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.1871320412258169,-20.0,21.54074074074074
+Gaza,Cheese (goat),milk and dairy,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.075137674410585,1.2247397428046716,16.829722222222223
+Gaza North,Cheese (goat),milk and dairy,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.1438680343903498,-22.977777777777785,21.02090909090909
+Gaza North,Cheese (goat),milk and dairy,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0668853260859402,0.0,16.694444444444443
+Gaza Strip,Cheese (goat),milk and dairy,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.541840199450757,94.62884731442364,25.4625
+Gaza Strip,Cheese (goat),milk and dairy,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.1954725424351478,33.08411214953272,39.71909090909091
+Rafah,Cheese (goat),milk and dairy,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.1246309268471942,-6.649999999999992,19.939545454545456
+Rafah,Cheese (goat),milk and dairy,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1097325953379378,2.439024390243916,16.966666666666665
+Bethlehem,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0604600748081226,-11.538461538461538,25.534
+Bethlehem,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0639522190057073,4.166666666666666,25.0332
+Bethlehem,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0544125767596105,-9.599999999999994,24.116666666666667
+Hebron,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.028597375431219,-2.114330462020357,25.22
+Hebron,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0087634533300918,2.519999999999996,25.05821428571429
+Hebron,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0158303364121064,3.419147224456965,25.602500000000003
+Jenin,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0180576083517577,-4.545454545454546,21.785714285714285
+Jenin,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0773152297084913,18.550000000000004,25.51666666666667
+Jenin,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.016901976015586,0.6326444538169489,23.05555555555556
+Jericho,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.1129032511841666,1.5975656143020225,24.734
+Jericho,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0305085873503343,-2.4390243902439024,20.36
+Jericho,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.032170330365974,2.5,20.88888888888889
+Nablus,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0191511383743065,0.0,28.6
+Nablus,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.167696514591883,-26.44827586206897,27.13689655172414
+Nablus,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0196131726084809,-0.5238095238095211,20.20888888888889
+Qalqiliya,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0595234675302414,16.071428571428573,29.5
+Qalqiliya,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.105845085306029,-23.968750000000007,28.9825
+Qalqiliya,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0103921566675209,1.0101010101010102,24.6775
+Ramallah,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.0409327583052906,0.0,29.33333333333333
+Ramallah,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1780369862988942,-9.090909090909092,28.120689655172413
+Ramallah,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0569522100714001,8.88888888888889,23.416666666666668
+Tulkarem,Cheese (goat),milk and dairy,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.055053013491562,0.0,25.5
+Tulkarem,Cheese (goat),milk and dairy,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0396123624670619,4.510638297872335,24.2368
+Tulkarem,Cheese (goat),milk and dairy,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0449658040734525,-11.66263115415658,24.05972222222222
+West Bank,Cheese (goat),milk and dairy,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0347729832916503,8.862948551664509,24.31583333333333
+West Bank,Cheese (goat),milk and dairy,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0054024872729057,0.6708760852407329,25.41772727272727
+Gaza,Labaneh,milk and dairy,500 G,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0170457604450486,3.225806451612903,7.842222222222222
+Gaza,Labaneh,milk and dairy,500 G,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0261057591741173,2.1711366538952737,7.859666666666667
+Gaza,Labaneh,milk and dairy,500 G,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.043777467490909,-5.084745762711861,7.492222222222221
+Gaza North,Labaneh,milk and dairy,500 G,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0249599180289112,-6.25,7.571428571428571
+Gaza North,Labaneh,milk and dairy,500 G,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0435282819678143,-3.333333333333333,7.841071428571429
+Gaza North,Labaneh,milk and dairy,500 G,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0746726821022945,-2.941176470588238,7.061111111111111
+Gaza Strip,Labaneh,milk and dairy,500 G,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.0312035681736456,13.314447592067996,7.821111111111112
+Gaza Strip,Labaneh,milk and dairy,500 G,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.6346839997020445,118.75,10.20590909090909
+Rafah,Labaneh,milk and dairy,500 G,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0147034976796972,-6.874999999999998,7.975
+Rafah,Labaneh,milk and dairy,500 G,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0546308599669994,-7.286432160804021,7.458888888888889
+Bethlehem,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0477493901262547,-8.555555555555552,8.554
+Bethlehem,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Bethlehem,31.71,35.2,0.012222628302793,2.2499999999999964,8.2
+Bethlehem,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0261819907213381,6.96821515892421,8.349166666666667
+Hebron,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Hebron,31.52,35.09,0.064630739335276,0.0,7.864999999999999
+Hebron,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Hebron,31.52,35.09,0.0106129397000984,0.8684863523573236,8.051428571428572
+Hebron,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Hebron,31.52,35.09,0.023014090499965,5.067985166872684,8.18611111111111
+Jenin,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Jenin,32.46,35.29,0.0221369802788371,4.125000000000001,8.165000000000001
+Jenin,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Jenin,32.46,35.29,0.013930012950667,-3.9615846338535423,8.043
+Jenin,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Jenin,32.46,35.29,0.0431252195624168,12.5,8.463888888888889
+Jericho,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,9.0
+Jericho,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Jericho,31.86,35.47,0.0345456696059753,0.0,8.80448275862069
+Jericho,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Jericho,31.86,35.47,0.0126612290591993,2.857142857142857,8.969444444444443
+Nablus,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Nablus,32.22,35.25,0.0184910501641927,-2.638190954773869,7.75625
+Nablus,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Nablus,32.22,35.25,0.0192317711336068,-1.1553273427471098,7.993076923076923
+Nablus,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Nablus,32.22,35.25,0.0119972720567711,0.0,8.038888888888888
+Qalqiliya,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0652426593236743,-10.281517747858016,7.670999999999999
+Qalqiliya,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0489238247837018,13.668061366806144,7.804814814814814
+Qalqiliya,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0157338738475662,1.0935601458080175,8.218055555555557
+Ramallah,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.006592403598998,1.4999999999999902,8.026666666666666
+Ramallah,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1016081372896182,2.124999999999999,7.895185185185185
+Ramallah,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0398124784966403,9.282178217821782,8.451666666666666
+Tulkarem,Labaneh,milk and dairy,500 G,2013-2015,West Bank,Tulkarm,32.32,35.04,0.044167794917867,-9.375,7.628888888888889
+Tulkarem,Labaneh,milk and dairy,500 G,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0470915238839315,14.068965517241375,7.454516129032259
+Tulkarem,Labaneh,milk and dairy,500 G,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0155872527861533,0.0,7.904166666666667
+West Bank,Labaneh,milk and dairy,500 G,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0429997027676545,15.901060070671374,9.642777777777775
+West Bank,Labaneh,milk and dairy,500 G,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0057437793080099,0.0,9.807272727272728
+Gaza,Milk (pasteurized),milk and dairy,L,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.0718774108266757,15.384615384615383,7.163888888888888
+Gaza,Milk (pasteurized),milk and dairy,L,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0359444882699951,6.666666666666667,7.713333333333334
+Gaza,Milk (pasteurized),milk and dairy,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0086446596693614,0.0,8.028333333333334
+Gaza,Milk (pasteurized),milk and dairy,L,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0108938812002275,0.0,8.011000000000001
+Gaza,Milk (pasteurized),milk and dairy,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0602139236653406,-6.257982120051088,7.473333333333333
+Gaza,Milk (pasteurized),milk and dairy,L,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0,0.0,7.830000000000001
+Gaza,Milk (pasteurized),milk and dairy,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0654815149874223,-16.436464088397795,6.394722222222223
+Gaza North,Milk (pasteurized),milk and dairy,KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0,0.0,8.0
+Gaza North,Milk (pasteurized),milk and dairy,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0464565825929589,-3.333333333333333,7.318965517241379
+Gaza North,Milk (pasteurized),milk and dairy,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0676134156212206,-20.844327176781004,6.568333333333333
+Gaza Strip,Milk (pasteurized),milk and dairy,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.2974047385990894,34.5,7.706944444444444
+Gaza Strip,Milk (pasteurized),milk and dairy,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.4220773348626581,38.53779429987608,10.027727272727274
+Rafah,Milk (pasteurized),milk and dairy,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0037339827497741,-1.749999999999996,7.993636363636364
+Rafah,Milk (pasteurized),milk and dairy,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0753791202152997,-22.17898832684825,6.528055555555556
+Bethlehem,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0241787416458034,-5.0666666666666655,7.425
+Bethlehem,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0217408623276302,-5.4376657824933705,7.094666666666667
+Bethlehem,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.013760580716696,-4.207573632538567,7.050833333333333
+Hebron,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0073603211776513,0.0,7.4725
+Hebron,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0264875420791285,-7.142857142857147,7.285833333333334
+Hebron,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0321801433087636,-0.5780346820809253,6.737777777777778
+Jenin,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0291992661784804,-6.666666666666667,7.174
+Jenin,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.003575826996426,-1.12994350282486,6.997586206896552
+Jenin,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0071060274993949,1.156069364161851,7.0
+Jericho,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0342834783991213,-6.999999999999995,7.685714285714285
+Jericho,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0145911179395927,-0.7936507936507886,7.560416666666666
+Jericho,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0199301619050786,-2.3448275862068955,7.34
+Nablus,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0186227556425559,1.3368983957219205,7.4325
+Nablus,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0406008829843393,-1.6853932584269675,7.127857142857144
+Nablus,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0265408286321612,0.0,7.133611111111112
+Qalqiliya,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0047979246747059,0.8344923504867816,7.220000000000001
+Qalqiliya,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.015926849126121,-2.8011204481792618,6.971481481481482
+Qalqiliya,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0112076739339957,1.3024602026049183,6.947777777777778
+Ramallah,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,7.0
+Ramallah,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,7.0
+Ramallah,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0185025937368733,-1.2857142857142836,6.855277777777777
+Tulkarem,Milk (pasteurized),milk and dairy,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0231697676641824,1.7783857729138275,7.412222222222222
+Tulkarem,Milk (pasteurized),milk and dairy,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0242380675053873,5.571428571428567,7.283846153846154
+Tulkarem,Milk (pasteurized),milk and dairy,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.023714226178965,-1.9607843137254857,7.140277777777778
+West Bank,Milk (pasteurized),milk and dairy,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0467057326888171,11.73104434907009,7.413333333333333
+West Bank,Milk (pasteurized),milk and dairy,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0042961447242844,0.765306122448986,7.878636363636364
+Gaza,Milk (powder),milk and dairy,2.5 KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.1464583715347928,-27.40517241379311,89.30666666666667
+Gaza North,Milk (powder),milk and dairy,2.5 KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1452788148275399,-27.083333333333336,88.86833333333334
+Gaza Strip,Milk (powder),milk and dairy,2.5 KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.3085443914569852,165.18465399784867,101.45194444444444
+Gaza Strip,Milk (powder),milk and dairy,2.5 KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.3628400825235874,-56.15868940644294,125.31
+Rafah,Milk (powder),milk and dairy,2.5 KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1455339036346477,-27.76235906331309,88.90833333333335
+Bethlehem,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0043381933544862,1.1853959222380277,84.85799999999999
+Hebron,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0078504434552362,0.0,85.45
+Jenin,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0054940770272678,-1.3677987712994004,85.908
+Jericho,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,85.0
+Nablus,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0020649781851793,-0.2705882352941223,84.878
+Qalqiliya,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.003789359986659,0.7976190476190496,84.55
+Ramallah,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0056317244670537,0.397940074906371,85.49
+Tulkarem,Milk (powder),milk and dairy,2.5 KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0072293141717368,-0.8533021624780877,85.676
+West Bank,Milk (powder),milk and dairy,2.5 KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0204416613949905,9.39226519337018,94.72555555555556
+West Bank,Milk (powder),milk and dairy,2.5 KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0206395597669545,5.434896653026957,96.48318181818182
+Gaza,Yogurt,milk and dairy,500 G,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.018018018018018,3.7037037037037033,6.9375
+Gaza,Yogurt,milk and dairy,500 G,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.1046172692418522,-14.285714285714285,5.203846153846154
+Gaza,Yogurt,milk and dairy,500 G,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.092681848149236,-23.07692307692308,6.443055555555556
+Gaza North,Yogurt,milk and dairy,500 G,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0944788267246772,18.181818181818183,6.888888888888889
+Gaza North,Yogurt,milk and dairy,500 G,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0976027375600551,-28.57142857142857,5.134615384615385
+Gaza North,Yogurt,milk and dairy,500 G,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1401195663628394,-9.090909090909092,6.361111111111111
+Gaza Strip,Yogurt,milk and dairy,500 G,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.2490471701777531,74.02376910016979,6.240277777777778
+Gaza Strip,Yogurt,milk and dairy,500 G,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.9664523812078144,8.19512195121951,12.742272727272727
+Rafah,Yogurt,milk and dairy,500 G,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0687888643185244,19.818181818181817,5.095
+Rafah,Yogurt,milk and dairy,500 G,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0698292671653271,-11.373707533234857,6.686388888888889
+Bethlehem,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0431594724409852,-11.11111111111111,4.257
+Bethlehem,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.0364667747163694,13.250000000000009,4.113333333333333
+Bethlehem,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0279484908641477,4.415011037527598,4.6725
+Hebron,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Hebron,31.52,35.09,0.0,0.0,4.0
+Hebron,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Hebron,31.52,35.09,0.026042128501925,8.250000000000002,4.0496428571428575
+Hebron,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Hebron,31.52,35.09,0.0615106172578166,14.988290398126477,4.524166666666667
+Jenin,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Jenin,32.46,35.29,0.0159665503330131,0.0,4.024285714285715
+Jenin,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Jenin,32.46,35.29,0.0076438657448066,0.0,3.991851851851852
+Jenin,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Jenin,32.46,35.29,0.0336256651237359,0.0,4.038888888888889
+Jericho,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,4.0
+Jericho,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Jericho,31.86,35.47,0.0113871633576957,6.25,4.008333333333334
+Jericho,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Jericho,31.86,35.47,0.0246478255397507,5.263157894736842,4.954166666666667
+Nablus,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Nablus,32.22,35.25,0.0457137856976683,4.000000000000008,4.795714285714285
+Nablus,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Nablus,32.22,35.25,0.086521704641901,15.0943396226415,4.676206896551725
+Nablus,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Nablus,32.22,35.25,0.0147858965460181,0.0,4.993055555555555
+Qalqiliya,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0589830815255527,-4.444444444444448,4.266666666666667
+Qalqiliya,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0661644642781152,11.11111111111111,4.902758620689656
+Qalqiliya,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0511340408323113,0.0,5.223333333333333
+Ramallah,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0,0.0,4.0
+Ramallah,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,1.2974160664982894,-1.4563106796116625,5.347857142857143
+Ramallah,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0729024448320958,-0.990099009900991,4.130277777777778
+Tulkarem,Yogurt,milk and dairy,500 G,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0748902063820997,-13.671875000000004,4.736666666666667
+Tulkarem,Yogurt,milk and dairy,500 G,2016-2018,West Bank,Tulkarm,32.32,35.04,0.078241538764483,4.225352112676071,4.430714285714286
+Tulkarem,Yogurt,milk and dairy,500 G,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0206131023449582,2.702702702702685,4.376388888888889
+West Bank,Yogurt,milk and dairy,500 G,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0857902261398323,32.37250554323725,5.693611111111111
+West Bank,Yogurt,milk and dairy,500 G,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0042385890957417,0.335008375209388,5.976818181818183
+Gaza,Salt,miscellaneous food,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.144842363192696,28.20512820512821,1.302
+Gaza,Salt,miscellaneous food,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.1044201622043676,5.633802816901413,1.4162857142857144
+Gaza,Salt,miscellaneous food,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1531897719727916,-11.333333333333329,1.2658333333333334
+Gaza North,Salt,miscellaneous food,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.1492393539454123,0.0,1.351
+Gaza North,Salt,miscellaneous food,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0,0.0,1.5
+Gaza North,Salt,miscellaneous food,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1733851269839345,0.0,1.3472222222222223
+Gaza Strip,Salt,miscellaneous food,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.0655759470707384,816.6666666666666,3.744444444444445
+Gaza Strip,Salt,miscellaneous food,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.9268061398331872,-37.53086419753087,6.314545454545454
+Rafah,Salt,miscellaneous food,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.1345477945274463,0.0,1.375
+Rafah,Salt,miscellaneous food,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1538461538461538,0.0,1.625
+Bethlehem,Salt,miscellaneous food,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0706351956598657,-6.000000000000005,1.914
+Bethlehem,Salt,miscellaneous food,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0897945088408398,14.285714285714285,1.7838888888888889
+Bethlehem,Salt,miscellaneous food,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0192520044456546,0.0,1.9866666666666664
+Hebron,Salt,miscellaneous food,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0,0.0,1.5
+Hebron,Salt,miscellaneous food,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.055045871559633,0.0,1.5138888888888888
+Hebron,Salt,miscellaneous food,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0,0.0,1.5
+Jenin,Salt,miscellaneous food,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0,0.0,1.5
+Jenin,Salt,miscellaneous food,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0287504607445632,17.333333333333336,1.5072222222222222
+Jenin,Salt,miscellaneous food,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0101892272025842,0.0,1.7736111111111112
+Jericho,Salt,miscellaneous food,KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,2.0
+Jericho,Salt,miscellaneous food,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0,0.0,2.0
+Jericho,Salt,miscellaneous food,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0142001949046359,0.0,1.9952777777777777
+Nablus,Salt,miscellaneous food,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.070860894953729,16.666666666666664,1.6505
+Nablus,Salt,miscellaneous food,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.053314323684717,4.571428571428576,1.708611111111111
+Nablus,Salt,miscellaneous food,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0518484617428615,9.289617486338797,1.9344444444444444
+Qalqiliya,Salt,miscellaneous food,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0760991712873527,-12.5,1.882
+Qalqiliya,Salt,miscellaneous food,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0518958558938019,0.0,1.9388888888888889
+Qalqiliya,Salt,miscellaneous food,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0239959777084773,-8.499999999999996,1.985833333333333
+Ramallah,Salt,miscellaneous food,KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0992882276211439,0.0,1.55
+Ramallah,Salt,miscellaneous food,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,1.1907328772536738,0.0,1.8888888888888888
+Ramallah,Salt,miscellaneous food,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,1.5
+Tulkarem,Salt,miscellaneous food,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0,0.0,1.5
+Tulkarem,Salt,miscellaneous food,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0,0.0,1.5
+Tulkarem,Salt,miscellaneous food,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0,0.0,1.5
+West Bank,Salt,miscellaneous food,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0154689794034474,0.0,1.9083333333333332
+West Bank,Salt,miscellaneous food,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0080748525161481,1.546391752577321,1.963181818181818
+Gaza,Sugar,miscellaneous food,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0658165419732324,16.666666666666664,3.375
+Gaza,Sugar,miscellaneous food,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.045176498227312,0.0,3.468888888888889
+Gaza,Sugar,miscellaneous food,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1448091103777662,-12.684365781710918,2.836111111111111
+Gaza North,Sugar,miscellaneous food,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0658165419732324,16.666666666666664,3.375
+Gaza North,Sugar,miscellaneous food,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0688137130799938,-28.57142857142857,3.41
+Gaza North,Sugar,miscellaneous food,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1222443214464929,-4.9999999999999964,2.4847222222222225
+Gaza Strip,Sugar,miscellaneous food,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.3591058786712311,1085.8108108108108,10.956388888888888
+Gaza Strip,Sugar,miscellaneous food,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,2.0300287898880307,-65.96363636363637,38.783181818181816
+Rafah,Sugar,miscellaneous food,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0860523261757747,-30.15463917525773,3.345
+Rafah,Sugar,miscellaneous food,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1260252785952975,25.52301255230125,2.328888888888889
+Bethlehem,Sugar,miscellaneous food,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0521180777830172,7.142857142857142,3.6935
+Bethlehem,Sugar,miscellaneous food,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.025326368845511,-3.200000000000003,3.843055555555555
+Bethlehem,Sugar,miscellaneous food,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0503288992481538,8.839779005524857,3.816111111111111
+Hebron,Sugar,miscellaneous food,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0284552144337568,-2.234636871508381,3.508
+Hebron,Sugar,miscellaneous food,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0705760374694779,-5.142857142857148,3.575
+Hebron,Sugar,miscellaneous food,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0361533703502041,10.233918128654974,3.3922222222222222
+Jenin,Sugar,miscellaneous food,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.048729739395,-7.6923076923076925,3.113
+Jenin,Sugar,miscellaneous food,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0728068760577066,-2.333333333333328,3.133055555555556
+Jenin,Sugar,miscellaneous food,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0190781437358331,-0.9771986970683976,3.002222222222222
+Jericho,Sugar,miscellaneous food,KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0667426805515645,0.0,4.7565
+Jericho,Sugar,miscellaneous food,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0894905623920708,-8.675799086757989,4.3575
+Jericho,Sugar,miscellaneous food,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0416055714666954,0.0,3.855277777777778
+Nablus,Sugar,miscellaneous food,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0365890885687483,0.0,3.4875
+Nablus,Sugar,miscellaneous food,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0833511017513159,-9.42857142857143,3.513055555555556
+Nablus,Sugar,miscellaneous food,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0363107548879786,1.1730205278592385,3.2511111111111117
+Qalqiliya,Sugar,miscellaneous food,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0779962603109298,-14.285714285714285,3.333
+Qalqiliya,Sugar,miscellaneous food,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.06857975994293,6.493506493506485,3.281111111111111
+Qalqiliya,Sugar,miscellaneous food,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0495664045267667,16.77215189873417,3.1322222222222225
+Ramallah,Sugar,miscellaneous food,KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0254480801049345,6.666666666666667,3.9815
+Ramallah,Sugar,miscellaneous food,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.045370322329863,-1.2886597938144284,4.002222222222223
+Ramallah,Sugar,miscellaneous food,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0526841450637294,-3.5326086956521827,3.479722222222222
+Tulkarem,Sugar,miscellaneous food,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0635013801985496,-9.909909909909912,3.2025
+Tulkarem,Sugar,miscellaneous food,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0786134602706186,0.0,3.248055555555556
+Tulkarem,Sugar,miscellaneous food,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0608204582953714,16.666666666666664,3.1083333333333334
+West Bank,Sugar,miscellaneous food,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.1094211384144975,30.199430199430218,4.271111111111111
+West Bank,Sugar,miscellaneous food,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0462036102154033,-11.622807017543847,4.287727272727273
+Gaza,Sugar (white),miscellaneous food,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.144175964620577,-39.45454545454545,3.88
+Gaza,Sugar (white),miscellaneous food,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.1361045167050759,35.13513513513513,4.202777777777778
+Gaza,Sugar (white),miscellaneous food,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.1045958977548208,-17.647058823529413,3.511388888888889
+Gaza,Sugar (white),miscellaneous food,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0575081330278628,-17.142857142857146,3.421111111111111
+Gaza,Sugar (white),miscellaneous food,KG,2019-2021,Gaza Strip,Gaza,31.51,34.46,0.0453085192392849,-8.219178082191773,2.7546153846153847
+Gaza,Tea,miscellaneous food,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0312127768424157,-7.142857142857142,13.225
+Gaza,Tea,miscellaneous food,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0512323607181929,0.0,13.326285714285715
+Gaza,Tea,miscellaneous food,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.061789426190721,-12.0,12.52777777777778
+Gaza North,Tea,miscellaneous food,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0334102150027501,-7.142857142857142,13.275
+Gaza North,Tea,miscellaneous food,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0665306870749094,0.0,13.72
+Gaza North,Tea,miscellaneous food,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.029854578468281,-4.0,12.194444444444445
+Gaza Strip,Tea,miscellaneous food,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.8954238419919487,348.9795918367347,29.157222222222224
+Gaza Strip,Tea,miscellaneous food,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.8787891771970495,243.69885433715223,69.44681818181817
+Rafah,Tea,miscellaneous food,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0509950280329897,0.0,13.746363636363638
+Rafah,Tea,miscellaneous food,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0386270341190379,-8.0,12.370833333333334
+Bethlehem,Tea,miscellaneous food,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0451989991495876,-18.75,15.4745
+Bethlehem,Tea,miscellaneous food,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0469787767426475,16.279069767441857,14.851944444444444
+Bethlehem,Tea,miscellaneous food,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0279776310651878,4.5161290322580605,15.761111111111113
+Hebron,Tea,miscellaneous food,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0201782143141858,-1.639344262295082,14.937
+Hebron,Tea,miscellaneous food,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0143321850309477,2.333333333333331,14.96
+Hebron,Tea,miscellaneous food,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0129765103008091,2.4421593830334127,15.79861111111111
+Jenin,Tea,miscellaneous food,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0027135778718275,0.0,14.008500000000002
+Jenin,Tea,miscellaneous food,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0176384698841687,5.214285714285717,14.043888888888889
+Jenin,Tea,miscellaneous food,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0292701164188509,7.166778298727397,15.372222222222222
+Jericho,Tea,miscellaneous food,KG,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0,0.0,15.0
+Jericho,Tea,miscellaneous food,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0103075509947061,0.0,15.064444444444446
+Jericho,Tea,miscellaneous food,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0151515462639596,0.0,15.137777777777778
+Nablus,Tea,miscellaneous food,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0183439667864976,3.7037037037037033,13.7
+Nablus,Tea,miscellaneous food,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0332605598456713,5.857142857142859,14.004722222222222
+Nablus,Tea,miscellaneous food,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.010050743414635,1.5572105619499017,14.92361111111111
+Qalqiliya,Tea,miscellaneous food,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0249137481338423,1.2148823082763869,13.4675
+Qalqiliya,Tea,miscellaneous food,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0343579360423993,7.500000000000005,14.134444444444444
+Qalqiliya,Tea,miscellaneous food,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0073659235359445,-0.647249190938509,15.254166666666666
+Ramallah,Tea,miscellaneous food,KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0425034455168167,12.5,14.681
+Ramallah,Tea,miscellaneous food,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1256371828008308,-1.5873015873015872,14.695555555555554
+Ramallah,Tea,miscellaneous food,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0100790820671339,3.6432160804020106,16.226666666666667
+Tulkarem,Tea,miscellaneous food,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0313746535958608,7.6923076923076925,13.3935
+Tulkarem,Tea,miscellaneous food,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.014613388486594,4.3636363636363615,13.956944444444444
+Tulkarem,Tea,miscellaneous food,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0307973272598248,5.59726962457338,15.605555555555554
+West Bank,Tea,miscellaneous food,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0159878963042541,4.749841671944269,16.24277777777778
+West Bank,Tea,miscellaneous food,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0063895831766943,2.1739130434782794,16.785
+Gaza Strip,Fuel (diesel),non-food,L,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.8673552077380382,943.0645161290322,32.38
+Gaza Strip,Fuel (diesel),non-food,L,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.5122116945125282,-26.10576923076924,53.54909090909091
+West Bank,Fuel (diesel),non-food,L,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0333181058546135,-1.782820097244738,6.240416666666667
+West Bank,Fuel (diesel),non-food,L,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.1733491804491988,48.34983498349836,6.599545454545455
+Gaza Strip,"Fuel (gas, cooking)",non-food,12 KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.023043981304797,834.4701754385964,241.73416666666665
+Gaza Strip,"Fuel (gas, cooking)",non-food,12 KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.1132184233361075,-83.31385767790263,1249.7722727272728
+West Bank,"Fuel (gas, cooking)",non-food,12 KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.005550040168154,1.0840108401083972,74.55833333333332
+West Bank,"Fuel (gas, cooking)",non-food,12 KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.1020759778971798,26.45074224021593,79.85000000000001
+Gaza,Fuel (petrol-gasoline),non-food,L,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0324012835125784,-11.202635914332792,5.886521739130435
+Gaza,Fuel (petrol-gasoline),non-food,L,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0791999373997178,15.213358070500934,5.797222222222222
+Gaza North,Fuel (petrol-gasoline),non-food,L,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0318503002321666,-11.202635914332792,5.882916666666667
+Gaza North,Fuel (petrol-gasoline),non-food,L,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0791999373997178,15.213358070500934,5.797222222222222
+Gaza Strip,Fuel (petrol-gasoline),non-food,L,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.2102891375163796,2154.428341384863,57.02194444444444
+Gaza Strip,Fuel (petrol-gasoline),non-food,L,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.6292771032395881,-1.444444444444441,149.4740909090909
+Rafah,Fuel (petrol-gasoline),non-food,L,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.033153628087337,-11.202635914332792,5.887272727272728
+Rafah,Fuel (petrol-gasoline),non-food,L,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0791999373997178,15.213358070500934,5.797222222222222
+Bethlehem,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0311238831505784,-2.9654036243822173,6.09125
+Bethlehem,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0728612081372343,7.625649913344895,5.8116666666666665
+Hebron,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Hebron,31.52,35.09,0.0778069122790323,-2.9654036243822173,6.005
+Hebron,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Hebron,31.52,35.09,0.0728612081372343,7.625649913344895,5.8116666666666665
+Jenin,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Jenin,32.46,35.29,0.0311238831505784,-2.9654036243822173,6.09125
+Jenin,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Jenin,32.46,35.29,0.0728612081372343,7.625649913344895,5.8116666666666665
+Jericho,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Jericho,31.86,35.47,0.0311238831505784,-2.9654036243822173,6.09125
+Jericho,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Jericho,31.86,35.47,0.0728612081372343,7.625649913344895,5.8116666666666665
+Nablus,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Nablus,32.22,35.25,0.0311238831505784,-2.9654036243822173,6.09125
+Nablus,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Nablus,32.22,35.25,0.0728612081372343,7.625649913344895,5.8116666666666665
+Qalqiliya,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0311238831505784,-2.9654036243822173,6.09125
+Qalqiliya,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0728612081372343,7.625649913344895,5.8116666666666665
+Ramallah,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.062035042982517,-2.9654036243822173,6.0183333333333335
+Ramallah,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0728612081372343,7.625649913344895,5.8116666666666665
+Tulkarem,Fuel (petrol-gasoline),non-food,L,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0311238831505784,-2.9654036243822173,6.09125
+Tulkarem,Fuel (petrol-gasoline),non-food,L,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0728612081372343,7.625649913344895,5.8116666666666665
+West Bank,Fuel (petrol-gasoline),non-food,L,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0501338604939199,11.755233494363935,6.761388888888889
+West Bank,Fuel (petrol-gasoline),non-food,L,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0608809206143969,12.98145506419401,7.205454545454546
+Gaza,Water (drinking),non-food,Cubic meter,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.1954244480162199,-32.0,1.26
+Gaza,Water (drinking),non-food,Cubic meter,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.1233774361108358,27.450980392156865,1.2168571428571429
+Gaza,Water (drinking),non-food,Cubic meter,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0835626662431687,7.500000000000007,1.2858333333333334
+Gaza North,Water (drinking),non-food,Cubic meter,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.4056193484987818,-56.66666666666666,1.075
+Gaza North,Water (drinking),non-food,Cubic meter,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1915266340075416,53.84615384615385,0.726388888888889
+Gaza North,Water (drinking),non-food,Cubic meter,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1951800145897066,0.0,1.125
+Gaza Strip,Water (drinking),non-food,Cubic meter,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.0901576658875646,-10.135135135135128,1.4633333333333334
+Gaza Strip,Water (drinking),non-food,Cubic meter,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.1200252351861528,-18.79699248120301,1.2322727272727272
+Rafah,Water (drinking),non-food,Cubic meter,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0710488587865268,33.928571428571416,1.1381818181818184
+Rafah,Water (drinking),non-food,Cubic meter,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0927572682239161,33.33333333333333,1.913888888888889
+Bethlehem,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0118322963795519,-0.2369668246445447,4.225499999999999
+Bethlehem,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0424836609992694,6.888361045130642,4.380555555555556
+Bethlehem,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0084304343422131,0.0,4.483333333333333
+Hebron,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Hebron,31.52,35.09,0.075535577017015,0.0,4.85
+Hebron,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Hebron,31.52,35.09,0.1018729996142686,-20.0,4.1963888888888885
+Hebron,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Hebron,31.52,35.09,0.0956247127642767,25.0,4.236111111111111
+Jenin,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Jenin,32.46,35.29,0.0192014862547931,2.8436018957346,4.2875
+Jenin,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Jenin,32.46,35.29,0.0,0.0,4.34
+Jenin,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Jenin,32.46,35.29,0.031986225404035,0.0,4.381666666666667
+Jericho,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Jericho,31.86,35.47,0.0035356511490867,0.7109004739336553,4.2425
+Nablus,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Nablus,32.22,35.25,0.0124224296126017,-1.17647058823529,4.222105263157895
+Nablus,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Nablus,32.22,35.25,0.0204964993091055,0.0,4.13
+Nablus,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Nablus,32.22,35.25,0.0,0.0,4.2
+Qalqiliya,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0,0.0,4.0
+Qalqiliya,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0,0.0,4.0
+Qalqiliya,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Qalqilya,32.19,34.98,0.6205433487894555,300.0,1.9583333333333333
+Ramallah,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0,0.0,4.5
+Ramallah,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1132075471698113,0.0,4.416666666666667
+Ramallah,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,4.5
+Tulkarem,Water (drinking),non-food,Cubic meter,2013-2015,West Bank,Tulkarm,32.32,35.04,0.132742846320153,-5.882352941176463,3.495
+Tulkarem,Water (drinking),non-food,Cubic meter,2016-2018,West Bank,Tulkarm,32.32,35.04,0.1353337689135517,-21.875000000000007,2.7347222222222225
+Tulkarem,Water (drinking),non-food,Cubic meter,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0,0.0,2.5
+West Bank,Water (drinking),non-food,Cubic meter,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0129601837059115,3.466666666666664,3.804444444444445
+West Bank,Water (drinking),non-food,Cubic meter,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0098888429783924,-3.3505154639175228,3.8681818181818177
+Gaza,Oil (maize),oil and fats,3 L,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0455052829284779,-8.509803921568635,23.5645
+Gaza,Oil (maize),oil and fats,3 L,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0570022017304619,-17.038983793254477,22.301944444444445
+Gaza,Oil (maize),oil and fats,3 L,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1125558186090378,38.54276663146777,21.00333333333333
+Gaza North,Oil (maize),oil and fats,3 L,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0428483660890693,-9.803921568627452,23.652
+Gaza North,Oil (maize),oil and fats,3 L,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0103932922550817,0.0,23.0
+Gaza North,Oil (maize),oil and fats,3 L,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0719164786684034,16.129032258064516,22.89305555555556
+Gaza Strip,Oil (maize),oil and fats,3 L,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.6078872633538213,238.18722139673105,47.7375
+Gaza Strip,Oil (maize),oil and fats,3 L,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.0617645206418127,-44.50821294280626,68.16727272727273
+Rafah,Oil (maize),oil and fats,3 L,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0496489835131849,-20.0,23.931818181818183
+Rafah,Oil (maize),oil and fats,3 L,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1117128268352057,32.650000000000006,21.004166666666663
+Bethlehem,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0568276617031437,-5.319999999999993,23.0585
+Bethlehem,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0231897922665087,-3.971271651880022,22.386666666666667
+Bethlehem,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0541515114332341,16.80598328200616,24.114166666666662
+Hebron,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Hebron,31.52,35.09,0.024426842598766,-4.2105263157894735,23.125
+Hebron,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Hebron,31.52,35.09,0.0134146407286952,-0.087912087912086,22.50277777777778
+Hebron,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Hebron,31.52,35.09,0.0630714502231718,17.33333333333333,23.631944444444443
+Jenin,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Jenin,32.46,35.29,0.0206781154990232,1.5228426395939008,21.374
+Jenin,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Jenin,32.46,35.29,0.0203769256755762,5.203938115330535,21.745
+Jenin,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Jenin,32.46,35.29,0.0887609049062832,22.281639928698752,23.38805555555556
+Jericho,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Jericho,31.860000000000003,35.47,0.0381120114651996,-9.090909090909092,26.675
+Jericho,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Jericho,31.86,35.47,0.0449679444886597,3.92156862745098,25.27777777777778
+Jericho,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Jericho,31.86,35.47,0.0426876606280989,0.9259259259259258,25.13888888888889
+Nablus,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Nablus,32.22,35.25,0.0382993727425232,-11.523521795425124,21.067
+Nablus,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Nablus,32.22,35.25,0.0436755473063001,2.1428571428571392,20.39805555555556
+Nablus,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Nablus,32.22,35.25,0.0512685315162489,16.19850187265918,21.99277777777778
+Qalqiliya,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0705213807465329,-16.9811320754717,24.043
+Qalqiliya,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0188710336820955,-3.869565217391307,22.721111111111117
+Qalqiliya,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0727963791677517,21.719457013574647,23.352777777777774
+Ramallah,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.0542732317165307,-13.20754716981132,24.4875
+Ramallah,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0625556197025123,0.0,23.029166666666665
+Ramallah,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.068066243800503,20.72743207712533,24.20388888888889
+Tulkarem,Oil (maize),oil and fats,3 L,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0482058673993215,-12.0,23.1625
+Tulkarem,Oil (maize),oil and fats,3 L,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0091696966341253,0.8306414397784943,21.93583333333333
+Tulkarem,Oil (maize),oil and fats,3 L,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0592411387611591,16.32747456059203,23.04888888888889
+West Bank,Oil (maize),oil and fats,3 L,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0570994398956039,14.847328244274811,30.73333333333333
+West Bank,Oil (maize),oil and fats,3 L,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0101611037829674,2.6281208935610945,30.83636363636364
+Gaza,Oil (olive),oil and fats,KG,2007-2009,Gaza Strip,Gaza,31.510000000000005,34.46,0.0739974136164249,24.808510638297864,26.64527777777778
+Gaza,Oil (olive),oil and fats,KG,2010-2012,Gaza Strip,Gaza,31.510000000000005,34.46,0.0336399454052223,-5.903225806451608,30.435
+Gaza,Oil (olive),oil and fats,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.0602305944002066,20.0,31.982222222222227
+Gaza,Oil (olive),oil and fats,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.0530265922002393,1.0223298358891455,35.609722222222224
+Gaza,Oil (olive),oil and fats,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.0815264589042633,-17.25067385444744,32.077777777777776
+Gaza North,Oil (olive),oil and fats,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0488734131692547,-13.05714285714286,35.580416666666665
+Gaza North,Oil (olive),oil and fats,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.042352915057415,-6.454630495790459,32.015277777777776
+Gaza Strip,Oil (olive),oil and fats,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.3766483245297709,150.0,39.92138888888889
+Gaza Strip,Oil (olive),oil and fats,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.8474062681974829,-54.215698168142666,63.29545454545455
+Rafah,Oil (olive),oil and fats,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0640731119751501,-19.56756756756756,36.17090909090909
+Rafah,Oil (olive),oil and fats,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0440719603653986,4.602510460251047,28.70444444444444
+Bethlehem,Oil (olive),oil and fats,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0182694938794865,7.038598767434323,31.9
+Bethlehem,Oil (olive),oil and fats,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0404804325629687,-5.11172329354148,33.28277777777778
+Hebron,Oil (olive),oil and fats,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0370662708271625,14.714240606251964,31.92083333333333
+Hebron,Oil (olive),oil and fats,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0952627322480152,-16.300856531049252,33.12583333333333
+Jenin,Oil (olive),oil and fats,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0763110552115773,28.000000000000004,26.865
+Jenin,Oil (olive),oil and fats,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.053565657169624,-7.956715467854869,29.21583333333333
+Jericho,Oil (olive),oil and fats,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.086793361193955,16.666666666666664,29.809166666666663
+Jericho,Oil (olive),oil and fats,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0526096436451875,-12.371428571428568,33.21277777777778
+Nablus,Oil (olive),oil and fats,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0592372726438641,23.773584905660368,28.53916666666667
+Nablus,Oil (olive),oil and fats,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0929261095389255,-13.946587537091997,29.194444444444443
+Qalqiliya,Oil (olive),oil and fats,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0797149576095634,27.442371020856204,29.3275
+Qalqiliya,Oil (olive),oil and fats,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.1205253871473592,-18.56372409877944,29.55944444444445
+Ramallah,Oil (olive),oil and fats,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0824462461099071,30.0,31.55333333333333
+Ramallah,Oil (olive),oil and fats,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0660523614283375,-10.370754472387866,35.170833333333334
+Tulkarem,Oil (olive),oil and fats,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.1077282496942789,35.88461538461537,28.261666666666667
+Tulkarem,Oil (olive),oil and fats,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.1210701710674655,-14.285714285714285,29.56888888888889
+West Bank,Oil (olive),oil and fats,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0695829760491942,14.938721430937402,31.741666666666667
+West Bank,Oil (olive),oil and fats,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0810245679953357,14.61937716262976,38.22454545454545
+Gaza Strip,"Beans (fava, small, tinned)",pulses and nuts,380 G,2022-2024,Gaza Strip,Kan Younis,31.35,34.33,0.5345528503606962,171.03174603174605,3.4925925925925925
+Gaza Strip,"Beans (fava, small, tinned)",pulses and nuts,380 G,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.8869533661485769,-37.91748526522593,5.384545454545455
+West Bank,"Beans (fava, small, tinned)",pulses and nuts,380 G,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0070526693405462,-2.325581395348839,3.3862962962962966
+West Bank,"Beans (fava, small, tinned)",pulses and nuts,380 G,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0446341977464798,0.5899705014749268,3.422272727272728
+Gaza,Chickpeas,pulses and nuts,KG,2013-2015,Gaza Strip,Gaza,31.510000000000005,34.46,0.1485849477802274,-29.17820867959372,8.408888888888889
+Gaza,Chickpeas,pulses and nuts,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.0631718944917177,1.156069364161851,6.783
+Gaza,Chickpeas,pulses and nuts,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1289167225694474,-17.35159817351599,5.737222222222222
+Gaza North,Chickpeas,pulses and nuts,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.2079295618031406,-33.33333333333333,8.428571428571429
+Gaza North,Chickpeas,pulses and nuts,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.0765276307800256,0.0,6.140909090909091
+Gaza North,Chickpeas,pulses and nuts,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0722074457704636,-14.09168081494058,5.704166666666667
+Gaza Strip,Chickpeas,pulses and nuts,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.7161220576902897,389.272030651341,8.604166666666666
+Gaza Strip,Chickpeas,pulses and nuts,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.9091668425417136,-51.31474103585657,11.033181818181818
+Rafah,Chickpeas,pulses and nuts,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0463122073917314,-2.333333333333328,6.334545454545455
+Rafah,Chickpeas,pulses and nuts,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0384752479154784,-4.948805460750854,5.9558333333333335
+Bethlehem,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.1429752011255589,-37.03703703703704,12.555555555555555
+Bethlehem,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.0966976840597844,8.749999999999991,10.163703703703703
+Bethlehem,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0657450804371145,-3.409090909090917,8.363888888888889
+Hebron,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.1432620077133689,-23.62264150943397,11.88642857142857
+Hebron,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.1152231994713193,-23.238095238095237,9.521428571428572
+Hebron,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0581371693880944,-3.125,7.502499999999999
+Jenin,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.2268046433138296,-30.55555555555556,8.081999999999999
+Jenin,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.1254525420911943,20.000000000000004,7.666071428571429
+Jenin,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0464669866341037,2.941176470588238,6.755555555555556
+Jericho,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0578118520263477,-9.749999999999998,12.007272727272728
+Jericho,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.1019057551325365,-17.13796058269066,10.289333333333332
+Jericho,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0686697924511969,-4.844290657439446,8.949444444444445
+Nablus,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.1128320635419677,-13.68888888888888,10.38714285714286
+Nablus,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1487202143486063,-27.89317507418397,9.33548387096774
+Nablus,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.0323571787321146,0.0,7.268611111111111
+Qalqiliya,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.059744440410768,5.555555555555555,12.938461538461535
+Qalqiliya,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1481556531044641,-27.184466019417474,10.208666666666666
+Qalqiliya,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0377039210329361,4.606060606060615,7.943333333333332
+Ramallah,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.0366310160513298,-7.142857142857142,13.696428571428571
+Ramallah,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1720671484944959,-14.285714285714285,13.62896551724138
+Ramallah,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.1983242993357428,-29.635761589403977,9.72
+Tulkarem,Chickpeas,pulses and nuts,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.1088570085397601,-20.301348136399675,11.321538461538465
+Tulkarem,Chickpeas,pulses and nuts,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0952099289808111,-18.413320274240945,10.350333333333332
+Tulkarem,Chickpeas,pulses and nuts,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0409274293368894,10.159118727050185,8.101388888888888
+West Bank,Chickpeas,pulses and nuts,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.025901592845445,8.877928483353893,8.378333333333334
+West Bank,Chickpeas,pulses and nuts,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0293780952084421,-9.336332958380202,8.503181818181817
+Gaza,Lentils,pulses and nuts,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0957427107756338,0.0,5.454545454545454
+Gaza,Lentils,pulses and nuts,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.1210711282275909,20.0,6.128
+Gaza,Lentils,pulses and nuts,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1282478974213255,-11.166666666666664,5.224722222222223
+Gaza North,Lentils,pulses and nuts,KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.0499739786607408,0.0,5.166666666666667
+Gaza North,Lentils,pulses and nuts,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.122423593329109,0.0,6.154074074074074
+Gaza North,Lentils,pulses and nuts,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1016144011945483,0.0,5.466666666666667
+Gaza Strip,Lentils,pulses and nuts,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.547657661026882,349.5559502664298,7.500833333333333
+Gaza Strip,Lentils,pulses and nuts,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.7620246938552196,-56.42811906269791,13.177272727272726
+Rafah,Lentils,pulses and nuts,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.061964934803554,-14.285714285714285,6.545454545454546
+Rafah,Lentils,pulses and nuts,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.0326410118188061,5.500000000000002,5.8475
+Bethlehem,Lentils,pulses and nuts,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0525888767697854,6.666666666666667,7.379090909090909
+Bethlehem,Lentils,pulses and nuts,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0367097412804281,-9.999999999999998,7.691212121212121
+Bethlehem,Lentils,pulses and nuts,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0222580915544009,1.388888888888884,7.083333333333333
+Hebron,Lentils,pulses and nuts,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0376619842689195,0.8064516129032205,7.62
+Hebron,Lentils,pulses and nuts,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0633406619630386,2.072538860103629,8.4690625
+Hebron,Lentils,pulses and nuts,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0634754122786357,-3.4482758620689653,6.75
+Jenin,Lentils,pulses and nuts,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.017423017411396,0.0,6.05
+Jenin,Lentils,pulses and nuts,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0910923901436847,0.0,6.694375
+Jenin,Lentils,pulses and nuts,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.0534210773642406,3.448275862068969,5.694444444444445
+Jericho,Lentils,pulses and nuts,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0541334575973432,6.25,8.36111111111111
+Jericho,Lentils,pulses and nuts,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0309059607365673,-3.225806451612903,7.753
+Jericho,Lentils,pulses and nuts,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0513595181957924,-4.5161290322580605,7.540277777777778
+Nablus,Lentils,pulses and nuts,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0565136201895137,15.454545454545462,6.768461538461538
+Nablus,Lentils,pulses and nuts,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.0980832140836082,-11.320754716981131,7.504482758620689
+Nablus,Lentils,pulses and nuts,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.049894347913422,-6.477093206951029,5.719722222222222
+Qalqiliya,Lentils,pulses and nuts,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0389191439388747,-1.4784946236559182,7.134285714285714
+Qalqiliya,Lentils,pulses and nuts,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0397626979724141,2.8416779431664407,7.694666666666666
+Qalqiliya,Lentils,pulses and nuts,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0544669880794636,5.405405405405398,7.055555555555555
+Ramallah,Lentils,pulses and nuts,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.0307605255544096,1.612903225806441,7.686666666666666
+Ramallah,Lentils,pulses and nuts,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1217179363119021,1.455026455026459,7.944838709677419
+Ramallah,Lentils,pulses and nuts,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.0300820893701148,10.349854227405247,7.242222222222221
+Tulkarem,Lentils,pulses and nuts,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0497985455195513,15.384615384615383,6.928571428571429
+Tulkarem,Lentils,pulses and nuts,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0590348201130323,14.285714285714285,7.433333333333334
+Tulkarem,Lentils,pulses and nuts,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0764596237685354,4.302477183833117,6.898333333333333
+West Bank,Lentils,pulses and nuts,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.060763527396042,19.26345609065157,7.703055555555555
+West Bank,Lentils,pulses and nuts,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0264089749092646,-6.904761904761905,8.134545454545455
+Gaza,Apples (red),vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0,0.0,4.08
+Gaza,Apples (red),vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.1524091168641029,-4.368932038834955,4.4548000000000005
+Gaza,Apples (red),vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.1986801407305448,26.410256410256405,4.7844444444444445
+Gaza North,Apples (red),vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1886853188619161,-22.752808988764045,5.873333333333334
+Gaza North,Apples (red),vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.1555194204655726,-32.2,4.372692307692308
+Gaza North,Apples (red),vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.2424808332692648,28.571428571428577,4.961111111111111
+Gaza Strip,Apples (red),vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.0703328950373183,790.1960784313725,12.81722222222222
+Gaza Strip,Apples (red),vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.2854464076560272,-43.95121951219512,30.08590909090909
+Rafah,Apples (red),vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.1495281034873908,1.4117647058823437,4.575454545454545
+Rafah,Apples (red),vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1768427639717253,-4.761904761904762,4.970833333333333
+Bethlehem,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0974352576217672,-14.320685434516523,7.855
+Bethlehem,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0723707689976319,-3.298153034300792,7.2408
+Bethlehem,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.0813563549208392,5.72987721691678,7.979999999999999
+Hebron,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.1064265457746364,-22.791712104689203,7.74
+Hebron,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.1169418859848137,17.053206002728512,8.294583333333334
+Hebron,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.0295466847436145,0.0,8.618055555555555
+Jenin,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.1702113416504502,-24.012158054711247,5.5
+Jenin,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.1627156739137103,0.0,5.3132
+Jenin,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.1756384732181252,0.0,5.072
+Jericho,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.025712973861329,3.7037037037037033,6.875
+Jericho,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.1089082791342883,10.107816711590296,7.873846153846154
+Jericho,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.0883755944523519,4.606060606060615,8.595
+Nablus,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0691936609335803,-9.68208092485549,6.208333333333333
+Nablus,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1504709257403926,6.719999999999998,6.744400000000001
+Nablus,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1096149833231396,0.0,6.4425
+Qalqiliya,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.0,0.0,8.0
+Qalqiliya,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1489792872049129,-8.707124010554091,7.3876
+Qalqiliya,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.0801844343960141,6.38002773925104,7.526111111111111
+Ramallah,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1293635506028602,-10.714285714285714,6.5564
+Ramallah,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.1263979473119856,5.076923076923078,6.753333333333334
+Tulkarem,Apples (red),vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.1826401424941964,-22.875,7.085
+Tulkarem,Apples (red),vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.2405679450868455,36.94390715667312,6.524166666666667
+Tulkarem,Apples (red),vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.0888363679265389,-12.77139208173691,7.768611111111111
+West Bank,Apples (red),vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.0582644019046593,18.990703851261628,8.24638888888889
+West Bank,Apples (red),vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.0345380947764396,6.104328523862384,9.617727272727272
+Gaza,Bananas (medium size),vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.1222414298858606,-17.3109243697479,5.706666666666667
+Gaza,Bananas (medium size),vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.2537357451672278,-53.09568480300187,4.2412
+Gaza,Bananas (medium size),vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.2070004191965485,-15.966386554621844,3.9352777777777774
+Gaza North,Bananas (medium size),vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.1656539411475909,-30.737704918032787,4.69
+Gaza North,Bananas (medium size),vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.2590880518160525,-29.268292682926838,4.1076
+Gaza North,Bananas (medium size),vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.2319615131523745,-39.1644908616188,3.716666666666667
+Gaza Strip,Bananas (medium size),vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.5440541579334195,1362.251655629139,8.104999999999999
+Gaza Strip,Bananas (medium size),vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.1033380628638796,-33.99913156752063,27.21181818181818
+Rafah,Bananas (medium size),vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.2509608108181725,-25.773195876288664,4.257272727272727
+Rafah,Bananas (medium size),vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.1985614927571657,-43.932038834951456,3.791388888888889
+Bethlehem,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.3371877623400043,-12.5,6.306666666666668
+Bethlehem,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.2261560369651057,-10.91703056768559,5.757999999999999
+Bethlehem,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.2205347992340003,-9.88235294117647,5.562222222222222
+Hebron,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.3056034412184614,1.1695906432748548,5.639600000000001
+Hebron,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.2265863877701573,-10.714285714285712,5.496111111111111
+Jenin,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.3815362811639793,-11.312217194570136,5.336666666666666
+Jenin,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.262483019189662,-49.609375,4.667692307692308
+Jenin,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.2694692604717473,-28.41409691629956,4.620555555555556
+Jericho,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.6506858821656968,170.4419889502762,6.705
+Jericho,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.3129429134373558,-61.55555555555555,5.202307692307692
+Jericho,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.1983968879008013,1.12994350282486,4.812222222222222
+Nablus,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.3152505509608299,0.0,5.3324
+Nablus,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1930443780394156,-25.0,4.894166666666667
+Qalqiliya,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.3159013933190534,54.39429928741093,6.293333333333334
+Qalqiliya,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.2939413913339438,-38.70967741935484,5.796538461538462
+Qalqiliya,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.2425428863575063,-3.200000000000003,5.236111111111111
+Ramallah,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.1024790612377378,18.446601941747566,4.24
+Ramallah,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.5684918779814888,4.12371134020619,6.327037037037037
+Ramallah,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2333218693968539,-17.156862745098042,4.937777777777778
+Tulkarem,Bananas (medium size),vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.2348024788966099,5.0,5.778333333333333
+Tulkarem,Bananas (medium size),vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.3208796127837379,-49.32533733133433,6.0404
+Tulkarem,Bananas (medium size),vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.2176038249917668,-3.504043126684633,5.401666666666667
+West Bank,Bananas (medium size),vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.1873042238762969,-1.621621621621623,4.612777777777778
+West Bank,Bananas (medium size),vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.160854678833388,46.61508704061896,6.866363636363636
+Gaza,Cauliflower,vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.3552613234566649,53.125,2.306538461538461
+Gaza,Cauliflower,vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.2876899956533807,-20.512820512820515,2.283611111111111
+Gaza North,Cauliflower,vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.2083811732376859,34.56221198156682,2.545
+Gaza North,Cauliflower,vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.2981012363183447,-14.285714285714285,1.984615384615385
+Gaza North,Cauliflower,vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.2534439276875891,-20.0,2.388055555555556
+Gaza Strip,Cauliflower,vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,0.8527467694198585,832.6086956521739,7.236111111111111
+Gaza Strip,Cauliflower,vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.6138114718756211,-51.79521276595744,15.153636363636364
+Rafah,Cauliflower,vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.3761193906376902,55.04587155963301,2.236818181818182
+Rafah,Cauliflower,vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.3414499149539469,-4.166666666666671,2.468611111111111
+Bethlehem,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.3208964490459713,97.56838905775076,5.914
+Bethlehem,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.2837391004481728,-25.9765625,5.554722222222222
+Hebron,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0,0.0,6.17
+Hebron,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.3293508068036787,81.81818181818183,5.703333333333334
+Hebron,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.3487243724028608,7.088607594936715,5.499444444444444
+Jenin,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0,0.0,4.33
+Jenin,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.2209735084729919,64.04494382022472,3.2916000000000003
+Jenin,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.1975105085784922,-27.450980392156865,3.500833333333333
+Jericho,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.4964148389755113,87.27810650887575,5.355
+Jericho,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.4651120888080984,6.488549618320608,4.5600000000000005
+Jericho,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.42074774445135,-34.66666666666667,4.523333333333333
+Nablus,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.2278636532719114,37.2093023255814,3.4133333333333336
+Nablus,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.2042992798516448,17.123287671232877,3.832222222222222
+Nablus,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1527077270815475,-2.492211838006233,3.535833333333333
+Qalqiliya,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.2889244422566795,-2.839116719242898,3.75
+Qalqiliya,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1788204417342982,-16.968325791855204,3.9924
+Qalqiliya,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.1546028189413402,14.330218068535824,3.678611111111112
+Ramallah,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.3516339910786522,66.1849710982659,4.605
+Ramallah,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.3428102112601267,15.272727272727272,3.964
+Ramallah,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2796047366041718,17.226890756302527,3.753055555555556
+Tulkarem,Cauliflower,vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0437120555642592,6.378986866791742,5.5
+Tulkarem,Cauliflower,vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.2678499965837732,34.91620111731844,4.700769230769231
+Tulkarem,Cauliflower,vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.2586747837725147,2.3391812865497097,4.570833333333334
+West Bank,Cauliflower,vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.2248479555414616,-13.829787234042543,4.823888888888889
+West Bank,Cauliflower,vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.2204448443625115,95.4225352112676,4.616818181818181
+Gaza,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.4005180364759284,85.51724137931035,1.84
+Gaza,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.2023993757528237,15.533980582524263,1.9604
+Gaza,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.3249381301934348,62.561576354679815,2.0305555555555554
+Gaza North,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0,0.0,1.44
+Gaza North,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.2593911066264699,3.0000000000000027,1.9132
+Gaza North,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.3139210961149262,45.49356223175966,2.066666666666667
+Gaza Strip,Cucumbers (greenhouse),vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.1933638734547811,979.050279329609,7.275000000000001
+Gaza Strip,Cucumbers (greenhouse),vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.8148696973451653,-47.25806451612903,19.21818181818182
+Rafah,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.2444776819229217,-30.95238095238096,1.9259090909090908
+Rafah,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.3424809129543067,47.0,1.921111111111111
+Bethlehem,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.1516376996139289,32.398753894081,3.6266666666666665
+Bethlehem,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.1161868651940355,-17.921146953405017,4.561739130434782
+Bethlehem,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.1783652371184327,9.67117988394584,4.873888888888889
+Hebron,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.4337752654423891,17.793594306049823,4.711666666666667
+Hebron,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.3531011753402104,111.08179419525068,5.354615384615385
+Hebron,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.3206644445140907,17.39130434782608,6.103611111111111
+Jenin,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0,0.0,2.38
+Jenin,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.2727845023261725,43.99999999999999,3.0174074074074078
+Jenin,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.3493556836761645,32.0,3.2002777777777776
+Jericho,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.2151861902696089,0.0,4.373333333333334
+Jericho,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.2039311831798775,-24.2,4.434166666666667
+Jericho,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.2264394882009682,25.407925407925404,4.580555555555556
+Nablus,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.3627536646979314,69.0,2.69
+Nablus,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1926020663795785,22.261484098939924,3.2716000000000003
+Nablus,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.3040203151188169,33.93393393393393,3.583333333333333
+Qalqiliya,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.1127162775536473,17.321016166281755,4.705
+Qalqiliya,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.1593004171224319,26.333333333333336,3.7656
+Qalqiliya,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.2515331372638322,55.5858310626703,4.161944444444445
+Ramallah,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.1929814641382218,24.35897435897435,4.041538461538462
+Ramallah,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2619271913210277,45.53072625698324,3.9427777777777777
+Tulkarem,Cucumbers (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.3544914394609972,-29.700272479564028,3.846666666666666
+Tulkarem,Cucumbers (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.1831262033666367,-1.2461059190031163,3.247407407407408
+Tulkarem,Cucumbers (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.2507884083978344,33.42857142857142,3.595277777777778
+West Bank,Cucumbers (greenhouse),vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.2461939605892333,15.038759689922475,5.115
+West Bank,Cucumbers (greenhouse),vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.2833940759207047,-40.61624649859944,4.668636363636363
+Gaza Strip,Eggplants (large),vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.35,34.33,1.0807506646586278,2152.906976744186,9.33962962962963
+Gaza Strip,Eggplants (large),vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.6345979176229681,-67.04545454545455,14.97
+West Bank,Eggplants (large),vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.1069521842293939,-15.035799522673038,4.161851851851852
+West Bank,Eggplants (large),vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.157707477501457,8.479532163742691,3.988636363636364
+Gaza,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.0476480505963622,-3.500000000000003,2.0166666666666666
+Gaza,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.2329175404586416,40.66985645933015,2.2248
+Gaza,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.3426145316495929,-40.98939929328622,2.2425
+Gaza North,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0,0.0,1.93
+Gaza North,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.232655166305702,58.5,2.132692307692308
+Gaza North,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.3022631326099308,-27.208480565371023,2.432777777777778
+Gaza Strip,"Onions (dry, local)",vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.672200923891004,1452.017937219731,11.575
+Gaza Strip,"Onions (dry, local)",vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,1.627728709148262,-45.12500000000001,38.08954545454546
+Rafah,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.269951008924607,60.20942408376965,2.194090909090909
+Rafah,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.3485067383895221,-25.819672131147534,2.189166666666667
+Bethlehem,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.0808685579599678,12.130177514792903,3.585
+Bethlehem,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.710000000000004,35.2,0.2581899056040369,61.47368421052632,3.8796296296296298
+Bethlehem,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.2654816899037228,-51.705320600272856,4.213333333333334
+Hebron,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.0,0.0,3.15
+Hebron,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.2334001726397934,79.00262467191601,3.8796
+Hebron,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.1757478390675727,-38.52201257861636,4.138611111111112
+Jenin,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.0757073641527352,11.312217194570136,2.335
+Jenin,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.3706628302777204,40.66666666666666,3.2164
+Jenin,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.3476605499730909,-25.8,3.2716666666666665
+Jericho,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0,0.0,2.42
+Jericho,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.3336303137976096,138.54961832061068,3.196
+Jericho,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.2036507301850812,-45.07874015748031,3.281944444444445
+Nablus,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0,0.0,2.31
+Nablus,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.2572103294181558,102.49221183800624,3.718
+Nablus,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.1768762663101945,-36.57142857142857,3.812222222222223
+Qalqiliya,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.2288966774536352,73.24675324675324,3.942916666666666
+Qalqiliya,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.1294092238434177,-40.38800705467372,4.064166666666667
+Ramallah,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Ramallah and Albireh,31.910000000000004,35.19,0.1151568978008313,17.763157894736842,3.0
+Ramallah,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.273043467255429,80.0,3.5132
+Ramallah,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2861961972528218,-45.67901234567901,3.259722222222222
+Tulkarem,"Onions (dry, local)",vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.1922982513792021,32.68156424581005,3.7075
+Tulkarem,"Onions (dry, local)",vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.2494062270334869,20.571428571428573,3.8188
+Tulkarem,"Onions (dry, local)",vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.204920824189877,-41.9773095623987,3.775
+West Bank,"Onions (dry, local)",vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.2085779575547276,38.88888888888889,4.499444444444444
+West Bank,"Onions (dry, local)",vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.143704762316084,2.9816513761467864,3.537272727272728
+Gaza,Oranges (big size),vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.1313750303843858,20.48192771084338,3.66
+Gaza,Oranges (big size),vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.51,34.46,0.061529100257316,-2.3809523809523827,2.58
+Gaza North,Oranges (big size),vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.54,34.48,0.0472088707323383,6.906906906906906,3.4450000000000003
+Gaza North,Oranges (big size),vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.540000000000003,34.48,0.1367893724963539,-23.22580645161291,2.8200000000000003
+Rafah,Oranges (big size),vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.0,0.0,2.47
+Bethlehem,Oranges (big size),vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.2495670992423108,42.85714285714285,4.25
+Bethlehem,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.0406383207578475,-5.586592178770954,3.48
+Hebron,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.0956374639302668,14.506172839506164,3.475
+Jenin,Oranges (big size),vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.3112640732848609,-30.20304568527919,2.745
+Jenin,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.0,0.0,2.5
+Jericho,Oranges (big size),vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.0149257368060485,2.1333333333333355,3.79
+Jericho,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.0,0.0,3.5
+Nablus,Oranges (big size),vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.0,0.0,3.21
+Nablus,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.1416461914618521,22.261484098939924,3.145
+Qalqiliya,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.0,0.0,3.05
+Ramallah,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.0,0.0,3.08
+Tulkarem,Oranges (big size),vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.0,0.0,3.5
+Tulkarem,Oranges (big size),vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.0389200237583537,-7.142857142857142,3.353333333333333
+Gaza,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,Gaza Strip,Gaza,31.51,34.46,0.511264864671363,-37.4,2.754
+Gaza,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,Gaza,31.510000000000005,34.46,0.3355190470077849,32.36514522821576,2.171851851851852
+Gaza,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,Gaza,31.510000000000005,34.46,0.4668078180551526,-63.04909560723515,2.061111111111112
+Gaza North,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,Gaza Strip,North Gaza,31.540000000000003,34.48,0.5829062407858417,-70.0,3.056666666666666
+Gaza North,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,North Gaza,31.54,34.48,0.3685165850921841,114.0,2.323076923076923
+Gaza North,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,North Gaza,31.540000000000003,34.48,0.4575528778603071,-59.81308411214954,2.1127777777777776
+Gaza Strip,Tomatoes (greenhouse),vegetables and fruits,KG,2022-2024,Gaza Strip,Kan Younis,31.350000000000005,34.33,1.8378120713493624,2030.2816901408453,11.592222222222222
+Gaza Strip,Tomatoes (greenhouse),vegetables and fruits,KG,2025-2027,Gaza Strip,Kan Younis,31.35,34.33,0.974606654839326,-16.552582451773493,24.33
+Rafah,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,Gaza Strip,Rafah,31.27,34.26,0.3316511371762211,30.737704918032787,2.088636363636364
+Rafah,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,Gaza Strip,Rafah,31.27,34.26,0.489827038370709,-68.42105263157895,2.013611111111111
+Bethlehem,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Bethlehem,31.71,35.2,0.5249627229572996,118.06853582554515,5.105
+Bethlehem,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Bethlehem,31.71,35.2,0.2341694618417525,-2.1660649819494604,4.818846153846153
+Bethlehem,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Bethlehem,31.71,35.2,0.233788678511881,-42.28934817170112,4.427499999999999
+Hebron,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Hebron,31.52,35.09,0.5280969262191322,130.33033033033033,5.9925
+Hebron,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Hebron,31.52,35.09,0.2651251861142945,-9.760000000000003,4.983333333333333
+Hebron,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Hebron,31.52,35.09,0.2616676419684342,-40.28571428571429,4.8116666666666665
+Jenin,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Jenin,32.46,35.29,0.2357668578488269,-17.846153846153847,3.39
+Jenin,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Jenin,32.46,35.29,0.4012356668710436,81.29770992366412,3.6468
+Jenin,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Jenin,32.46,35.29,0.3783904928772881,-38.833333333333336,3.5105555555555554
+Jericho,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Jericho,31.86,35.47,0.3676730683076602,51.97568389057751,3.5700000000000003
+Jericho,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Jericho,31.86,35.47,0.2761501358628798,25.739644970414204,4.0392
+Jericho,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Jericho,31.86,35.47,0.2265452060142987,-40.15748031496063,3.9125
+Nablus,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Nablus,32.22,35.25,0.1571348402636772,-20.0,7.875
+Nablus,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Nablus,32.22,35.25,0.3027610641290318,-26.236881559220382,3.873846153846154
+Nablus,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Nablus,32.22,35.25,0.2674537807471394,-30.020703933747416,3.655
+Qalqiliya,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Qalqilya,32.19,34.98,0.4543462792220047,45.68421052631579,4.15
+Qalqiliya,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Qalqilya,32.19,34.98,0.2341226412351253,40.69400630914826,3.843703703703704
+Qalqiliya,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Qalqilya,32.19,34.98,0.2842010430051374,-45.38745387453875,3.710555555555556
+Ramallah,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Ramallah and Albireh,31.91,35.19,0.2453111882696488,85.43307086614172,3.8325
+Ramallah,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Ramallah and Albireh,31.91,35.19,0.3262281192876834,8.370044052863433,4.29625
+Ramallah,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Ramallah and Albireh,31.91,35.19,0.2848832363980738,-41.03942652329749,3.5033333333333334
+Tulkarem,Tomatoes (greenhouse),vegetables and fruits,KG,2013-2015,West Bank,Tulkarm,32.32,35.04,0.1535431867719359,-19.587628865979376,3.5
+Tulkarem,Tomatoes (greenhouse),vegetables and fruits,KG,2016-2018,West Bank,Tulkarm,32.32,35.04,0.3179959938549678,-0.7874015748031503,3.7096
+Tulkarem,Tomatoes (greenhouse),vegetables and fruits,KG,2019-2021,West Bank,Tulkarm,32.32,35.04,0.3212157996115938,-40.32258064516129,3.768611111111111
+West Bank,Tomatoes (greenhouse),vegetables and fruits,KG,2022-2024,West Bank,Ramallah and Albireh,31.97,35.33,0.3281069241339291,-7.39219712525668,5.198888888888889
+West Bank,Tomatoes (greenhouse),vegetables and fruits,KG,2025-2027,West Bank,Ramallah and Albireh,31.969999999999995,35.33,0.3519513246486267,36.729857819905206,4.3554545454545455
